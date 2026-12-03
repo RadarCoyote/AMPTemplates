@@ -22,8 +22,8 @@ Meta.ExtraContainerPackages=[]
 Meta.ConfigReleaseState=NotSpecified
 Meta.NoCommercialUsage=False
 Meta.AppConfigId=aff84d24-eee8-40c7-8628-1cd8a5c0a384
-Meta.ConfigVersion=1
-Meta.ReleaseNotes=Initial release
+Meta.ConfigVersion=2
+Meta.ReleaseNotes=Added regional Steam AppID selection for North America and Rest of World installations
 Meta.BreakingReleaseNotes=
 Meta.AppIsMultiIPAware=False
 App.DisplayName=Arma 2
@@ -37,7 +37,7 @@ App.WindowsCommandLineArgs=
 App.CommandLineArgs={{$PlatformArgs}} -name=AMPServer "-profiles={{$FullBaseDir}}A2Master" "-bepath={{$FullBaseDir}}BattlEye" -port={{$GamePort}} -config=server.cfg -cfg=basic.cfg -world=empty -ip={{$ApplicationIPBinding}} {{$FormattedArgs}} {{parfile}}{{CustomServerArgs}}
 App.UseLinuxIOREDIR=False
 App.AppSettings={}
-App.EnvironmentVariables={"SteamAppId":"33900","WINEPREFIX":"{{$FullRootDir}}.wine","WINEARCH":"win64","WINEDEBUG":"-all"}
+App.EnvironmentVariables={"SteamAppId":"{{GameAppID}}","WINEPREFIX":"{{$FullRootDir}}.wine","WINEARCH":"win64","WINEDEBUG":"-all"}
 App.CommandLineParameterFormat="-{0}={1}"
 App.CommandLineParameterDelimiter= 
 App.ExitMethod=OS_CLOSE

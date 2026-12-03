@@ -795,6 +795,21 @@
         "EnumValues": {}
     },
     {
+        "DisplayName": "Game Data Region",
+        "Category": "SteamCMD and Updates",
+        "Subcategory": "Steam Downloads:download",
+        "Description": "Select the regional version of Arma 2 owned by your Steam account. Update the server after changing this setting.",
+        "Keywords": "game,client,region,steam,appid",
+        "FieldName": "GameAppID",
+        "InputType": "enum",
+        "ParamFieldName": "GameAppID",
+        "DefaultValue": "33900",
+        "EnumValues": {
+            "33900": "North America (default)",
+            "33910": "Rest of World"
+        }
+    },
+    {
         "DisplayName": "Game Data Branch",
         "Category": "SteamCMD and Updates",
         "Subcategory": "Steam Downloads:download",
